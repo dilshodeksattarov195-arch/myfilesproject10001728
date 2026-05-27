@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "metricscave",
+        "uuid": 14053824,
+        "checksum": "urcfyo"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "production"
+    }
+}
